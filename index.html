@@ -161,6 +161,12 @@ button:focus-visible{outline:2px solid #fff3c0;outline-offset:2px}
 .lane b,.tw b{font-family:Cinzel,Georgia,serif;color:var(--gold)}
 .lane small,.tw small{display:block;color:var(--dim);font-size:12px}
 .tw.sel{background:rgba(232,199,104,.08);outline:1px solid rgba(232,199,104,.5);border-radius:6px;padding-inline:6px}
+.tgh{margin:10px 0 2px;font-size:15px;color:var(--gold);border-bottom:2px solid var(--gold2);padding-bottom:4px}
+.tgw{margin-top:22px;border-top:2px solid var(--gold2);padding-top:14px}
+.tgl{padding:6px 0 4px;border-bottom:1px solid rgba(138,106,42,.22)}
+.tgl.shut{opacity:.6}
+.tgn{font:600 12px Cinzel,Georgia,serif;color:var(--dim);margin:2px 0 0;letter-spacing:.02em}
+.tgl .tw{border-bottom:0;padding:5px 0 5px 10px}
 .tw .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
 .tw .acts button{font-size:13px;padding:4px 10px}
 .specs{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
@@ -231,7 +237,7 @@ th{color:var(--gold);font-family:Cinzel,Georgia,serif;font-weight:600;font-size:
       <button id="mSet">Verwaltung</button>
       <button id="mHelp">Anleitung</button>
     </div>
-    <div class="ver">Version 0.6 · Mehr Items, Items ablegen</div>
+    <div class="ver">Version 0.7 · 8 Wege, 2. Turm-Spezialisierung</div>
   </div>
 </div>
 
@@ -330,7 +336,7 @@ th{color:var(--gold);font-family:Cinzel,Georgia,serif;font-weight:600;font-size:
     <p>Halte die Burg in der Mitte am Leben, bis alle Wellen überstanden sind. Fällt die Burg, ist das Spiel vorbei. Stirbt dein Held, wird er nach einem Countdown an der Burg wiederbelebt.</p>
     <h3>Steuerung</h3>
     <p>Linke Bildschirmhälfte: Finger auflegen und ziehen, um zu laufen. Der Held greift Gegner in Reichweite automatisch an. Rechts unten: Fähigkeiten antippen. Lange drücken zeigt die Beschreibung. Das goldene Plus lernt oder verbessert eine Fähigkeit (1 Punkt pro Stufe).</p>
-    <p class="hint">Tastatur: WASD/Pfeile laufen, 1–4 Fähigkeiten, Shift+1–4 lernen, Q/E/R/F/G/H Inventarplätze, Leertaste Start/nächste Welle, L Wege, T Türme, B Shop, P Pause.</p>
+    <p class="hint">Tastatur: WASD/Pfeile laufen, 1–4 Fähigkeiten, Shift+1–4 lernen, Q/E/R/F/G/H/J/K Inventarplätze, Leertaste Start/nächste Welle, L Wege, T Türme, B Shop, P Pause.</p>
     <h3>Modi</h3>
     <p><b>Endlos:</b> Nach der Vorbereitung kommen ununterbrochen Gegner aus allen offenen Wegen. Alle paar Minuten steigt die Stufe – die Gegner werden stärker und kommen dichter. Bosse erscheinen alle paar Stufen zusätzlich. Gespeichert wird jede Minute.</p>
     <p><b>Feste Anzahl:</b> Klassische Wellen mit Pausen dazwischen, Boss alle 5 Wellen, Endboss in der letzten Welle.</p>
@@ -338,10 +344,10 @@ th{color:var(--gold);font-family:Cinzel,Georgia,serif;font-weight:600;font-size:
     <p>Zu Beginn ist nur ein Weg offen. Öffne weitere Wege, wenn es dir zu leicht wird: Jeder zusätzliche offene Weg bringt mehr Gold, Erfahrung und Punkte, aber auch mehr Gegner. Neue Wege werden ab der nächsten Welle benutzt.</p>
     <p>Schließen kostet: Dein Held ist erschöpft (weniger Schaden und Tempo) und der Weg bleibt eine Weile gesperrt. Im Endlos-Modus geht das jederzeit (Erschöpfung und Sperre laufen auf Zeit), bei fester Anzahl nur zwischen den Wellen.</p>
     <h3>Türme</h3>
-    <p>Die vier Ecktürme der Burg schießen von Anfang an, aber schwach. Verbessere sie mit Gold (Button „Türme“ oder einen Turm antippen). Ab einer bestimmten Stufe wählst du eine Spezialisierung: Pfeilturm (sehr schnell, gut gegen Flieger), Kanone (Flächenschaden), Frost (verlangsamt) oder Arkan (ignoriert Rüstung, mehr Reichweite).</p>
+    <p>Die vier Ecktürme der Burg schießen von Anfang an, aber schwach. Verbessere sie mit Gold (Button „Türme“ oder einen Turm antippen). Ab einer bestimmten Stufe wählst du eine Spezialisierung: Pfeilturm (sehr schnell, gut gegen Flieger), Kanone (Flächenschaden), Frost (verlangsamt) oder Arkan (ignoriert Rüstung, mehr Reichweite). Später folgt eine zweite Spezialisierung mit je zwei Optionen, passend zur ersten.</p>
     <p>An jedem Weg gibt es zwei Bauplätze für zusätzliche Türme. Die sind teuer und lohnen sich erst später – und nur an offenen Wegen.</p>
     <h3>Items &amp; Shop</h3>
-    <p>Der Shop (Button „Shop“) verkauft Waffen, Rüstung, Zubehör und Tränke – kaufen geht nur in der Nähe der Burg. Du hast 6 Inventarplätze unten in der Mitte; Tränke benutzt du durch Antippen, andere Items zeigen beim Antippen ihre Werte. Lange drücken legt ein Item vor deinem Helden auf den Boden – es bleibt liegen (auch im Spielstand) und du sammelst es wieder ein, indem du drüberläufst, nachdem du dich einmal kurz entfernt hast. Rezepte kombinieren 2–3 Items gegen etwas Gold zu einem stärkeren. Gegner lassen selten Tränke fallen, Bosse immer ein seltenes Item – einfach drüberlaufen.</p>
+    <p>Der Shop (Button „Shop“) verkauft Waffen, Rüstung, Zubehör und Tränke – kaufen geht nur in der Nähe der Burg. Du hast 8 Inventarplätze unten in der Mitte; Tränke benutzt du durch Antippen, andere Items zeigen beim Antippen ihre Werte. Lange drücken legt ein Item vor deinem Helden auf den Boden – es bleibt liegen (auch im Spielstand) und du sammelst es wieder ein, indem du drüberläufst, nachdem du dich einmal kurz entfernt hast. Rezepte kombinieren 2–3 Items gegen etwas Gold zu einem stärkeren. Gegner lassen selten Tränke fallen, Bosse immer ein seltenes Item – einfach drüberlaufen.</p>
     <h3>Begleiter</h3>
     <p>Im Shop (Reiter „Begleiter“) heuerst du an der Burg einen Begleiter an: Wolf, Söldner, Bogenschützin oder Priesterin. Er folgt deinem Helden, kämpft selbst und setzt seine Fähigkeiten automatisch ein. Er bekommt einen Teil deiner Erfahrung; seine Fähigkeitspunkte verteilst du über sein Porträt links oben – oder lässt sie automatisch verteilen. Stirbt er, kommt er nach einer Wartezeit an der Burg zurück.</p>
     <h3>Auto-Wirken</h3>
@@ -418,7 +424,7 @@ const DEFAULTS = {
   autoHeilLP: 50,             // Heilung/Schutz unter diesem % der LP
   autoMinGegner: 3,           // Flächen-Skills ab so vielen Gegnern
   autoManaReserve: 0,         // % Mana, das Auto-Wirken zurückhält (nicht für Heilung/Ultimate)
-  wegeAnzahl: 4,              // Wege auf der Karte (2–4)
+  wegeAnzahl: 4,              // Wege auf der Karte (2–8)
   startWege: 1,               // offene Wege zum Start
   bonusProWeg: 25,            // % mehr Gold/Erfahrung/Punkte je zusätzlichem Weg
   schliessenErlaubt: 1,       // 1 = Wege dürfen geschlossen werden
@@ -431,8 +437,9 @@ const DEFAULTS = {
   turmSchadenSteigerung: 18,  // % mehr Schaden pro Turmstufe
   turmKosten: 40,             // Gold für die erste Verbesserung
   turmKostenSteigerung: 22,   // % teurer pro Turmstufe
-  turmMaxStufe: 20,
+  turmMaxStufe: 30,
   turmSpezAb: 10,             // ab dieser Stufe Spezialisierung wählen
+  turmSpez2Ab: 20,            // ab dieser Stufe zweite Spezialisierung wählen
   bauplatzPreis: 800,         // Gold für einen Turm auf einem Bauplatz
   heldLP: 100,                // % Lebenspunkte des Helden
   heldMaxStufe: 50,           // höchste Heldenstufe
@@ -474,8 +481,8 @@ const SETTINGS_UI = [
   {k:'bossAlleStufen',l:'Boss alle',min:1,max:50,s:1,u:'Stufen'},
   {k:'endbossAlleStufen',l:'Endboss alle',min:1,max:100,s:1,u:'Stufen'},
   {g:'Wege'},
-  {k:'wegeAnzahl',l:'Wege auf der Karte',min:2,max:4,s:1},
-  {k:'startWege',l:'Offene Wege zum Start',min:1,max:4,s:1},
+  {k:'wegeAnzahl',l:'Wege auf der Karte',min:2,max:8,s:1},
+  {k:'startWege',l:'Offene Wege zum Start',min:1,max:8,s:1},
   {k:'bonusProWeg',l:'Bonus je zusätzlichem Weg',min:0,max:300,s:5,u:'%'},
   {k:'schliessenErlaubt',l:'Wege schließen erlaubt',b:1},
   {k:'erschoepfung',l:'Stärke der Erschöpfung',min:0,max:90,s:5,u:'%'},
@@ -491,6 +498,7 @@ const SETTINGS_UI = [
   {k:'turmKostenSteigerung',l:'Preissteigerung pro Stufe',min:0,max:100,s:1,u:'%'},
   {k:'turmMaxStufe',l:'Maximale Turmstufe',min:2,max:60,s:1},
   {k:'turmSpezAb',l:'Spezialisierung ab Stufe',min:2,max:60,s:1},
+  {k:'turmSpez2Ab',l:'2. Spezialisierung ab Stufe',min:3,max:60,s:1},
   {k:'bauplatzPreis',l:'Preis Turm auf Bauplatz',min:0,max:50000,s:50,u:'Gold'},
   {g:'Items'},
   {k:'itemPreise',l:'Item-Preise',min:10,max:500,s:5,u:'%'},
@@ -512,7 +520,7 @@ const SETTINGS_UI = [
   {k:'autoManaReserve',l:'Mana-Reserve',min:0,max:80,s:5,u:'%'},
   {g:'Held & Belohnung'},
   {k:'heldLP',l:'Held-Lebenspunkte',min:20,max:500,s:5,u:'%'},
-  {k:'heldMaxStufe',l:'Höchste Heldenstufe',min:10,max:100,s:1},
+  {k:'heldMaxStufe',l:'Höchste Helden- und Begleiterstufe',min:10,max:250,s:1},
   {k:'lvlHeilLP',l:'LP-Heilung bei Stufenaufstieg',min:0,max:100,s:5,u:'%'},
   {k:'lvlHeilMana',l:'Mana bei Stufenaufstieg',min:0,max:100,s:5,u:'%'},
   {k:'wiederbelebungBasis',l:'Wiederbelebung Grundzeit',min:0,max:120,s:1,u:'s'},
@@ -530,7 +538,7 @@ const store = {
   del(k){try{localStorage.removeItem(k)}catch(e){delete this.mem[k]}}
 };
 let CFG = Object.assign({}, DEFAULTS, store.get('hs_cfg', {}));
-if(store.get('hs_cfgv',1)<3){const OLD={bauplatzPreis:1200};for(const k in OLD)if(CFG[k]===OLD[k])CFG[k]=DEFAULTS[k];store.set('hs_cfgv',3);if(store.get('hs_cfg',null))store.set('hs_cfg',CFG)}
+if(store.get('hs_cfgv',1)<4){const OLD={bauplatzPreis:1200,turmMaxStufe:20};for(const k in OLD)if(CFG[k]===OLD[k])CFG[k]=DEFAULTS[k];store.set('hs_cfgv',4);if(store.get('hs_cfg',null))store.set('hs_cfg',CFG)}
 
 const $ = id => document.getElementById(id);
 const TAU = Math.PI*2;
@@ -546,8 +554,13 @@ const LANE_DEFS = [
   {name:'Norden', pts:[[1200,90],[1120,330],[1290,590],[1180,850],[1200,1070]]},
   {name:'Osten',  pts:[[2310,1200],[2070,1120],[1810,1290],[1550,1180],[1350,1200]]},
   {name:'Süden',  pts:[[1200,2310],[1280,2070],[1110,1810],[1220,1550],[1200,1330]]},
-  {name:'Westen', pts:[[90,1200],[330,1280],[590,1110],[850,1220],[1050,1200]]}
+  {name:'Westen', pts:[[90,1200],[330,1280],[590,1110],[850,1220],[1050,1200]]},
+  {name:'Nordosten', pts:[[2130,270],[1930,420],[1800,620],[1580,800],[1360,1040]]},
+  {name:'Südwesten', pts:[[270,2130],[470,1980],[600,1780],[820,1600],[1040,1360]]},
+  {name:'Nordwesten', pts:[[270,270],[420,470],[620,600],[800,820],[1040,1040]]},
+  {name:'Südosten', pts:[[2130,2130],[1980,1930],[1780,1800],[1600,1580],[1360,1360]]}
 ];
+const COMPASS=[0,4,1,7,2,5,3,6];
 const CASTLE_TOWERS = [
   {n:'Burgturm Nordwest',x:CX-98,y:CY-60,top:150,by:44},
   {n:'Burgturm Nordost',x:CX+98,y:CY-60,top:150,by:44},
@@ -559,7 +572,7 @@ function slotPositions(i){
   let dx=b[0]-a[0], dy=b[1]-a[1]; const l=Math.hypot(dx,dy); dx/=l; dy/=l;
   return [[c[0]-dy*92, c[1]+dx*92],[c[0]+dy*92, c[1]-dx*92]];
 }
-const laneIdx = n => n<=2 ? [0,2] : n===3 ? [0,1,2] : [0,1,2,3];
+const laneIdx = n => n<=2 ? [0,2] : n===3 ? [0,1,2] : [0,1,2,3,4,5,6,7].slice(0,Math.min(8,n));
 function distSeg(px,py,ax,ay,bx,by){const dx=bx-ax,dy=by-ay,l=dx*dx+dy*dy;let t=l?((px-ax)*dx+(py-ay)*dy)/l:0;t=clamp(t,0,1);return Math.hypot(ax+t*dx-px,ay+t*dy-py)}
 function distPath(px,py,pts){let m=1e9;for(let i=0;i<pts.length-1;i++)m=Math.min(m,distSeg(px,py,pts[i][0],pts[i][1],pts[i+1][0],pts[i+1][1]));return m}
 
@@ -1030,7 +1043,7 @@ const ultReq=[6,11,16,21,26];
 const owlDur=r=>r>=4?10+8*(r-3)/6:10;
 const mirN=r=>Math.min(4,1+Math.floor(r/3));
 const reqLevel=(sk,rank)=>sk.ult?ultReq[rank]:1+2*rank;
-const BUFF_N={schutz:'Schutztrank',zorn:'Zornestrank',segen:'Segen',heulen:'Heulen',holy:'Göttlicher Sturm',taunt:'Spott',stone:'Steinhaut',whirl:'Klingenwirbel',owl:'Eulenblick',stars:'Sternenregen',mshield:'Manaschild'};
+const BUFF_N={weise:'Weisheit',schutz:'Schutztrank',zorn:'Zornestrank',segen:'Segen',heulen:'Heulen',holy:'Göttlicher Sturm',taunt:'Spott',stone:'Steinhaut',whirl:'Klingenwirbel',owl:'Eulenblick',stars:'Sternenregen',mshield:'Manaschild'};
 
 const ETYPES = {
   ghul:{n:'Ghul',hp:85,dmg:8,cd:.9,spd:118,rng:24,arm:0,r:13,gold:3,xp:12,from:1,w:3},
@@ -1051,12 +1064,12 @@ function heroStats(h){
   const at=h.at;
   if(at){s.maxHp+=at.hp*50;s.dmin+=at.dmg*4;s.dmax+=at.dmg*4;s.cd/=1+.03*at.as;s.maxMana+=at.mp*30;s.mpReg+=at.mp*.15}
   const ib=itemBonus(h);s.dmin+=ib.dmg;s.dmax+=ib.dmg;{let m=1+ib.dmgP/100;if(h.bf&&h.bf.zorn)m*=1.4;
-    if(S&&S.comps)for(const c of S.comps){if(c.alive&&c.type==='schuetzin'&&c.sk[2]){const r=c.sk[2]-1;m*=1+(8+4*r)/100;if(HERO[h.hid].b.shot)s.rng+=30+15*r}}
+    if(S&&S.comps)for(const c of S.comps){if(c.alive&&c.type==='schuetzin'&&c.sk[2]){const r=c.sk[2]-1;m*=1+(8+sl(r,4,2))/100;if(HERO[h.hid].b.shot)s.rng+=30+sl(r,15,5)}}
     s.dmin*=m;s.dmax*=m}s.red=Math.min(60,ib.red);s.maxHp+=ib.hp;s.maxMana+=ib.mana;s.arm+=ib.arm;s.cd/=1+ib.as/100;s.hpReg+=ib.reg;s.mpReg+=ib.mreg;s.spd=Math.min(420,s.spd+ib.spd);s.skill=ib.skill;s.cdr=Math.min(40,ib.cdr);s.ls=ib.ls;s.goldB=ib.gold;
   if(h.bf){
     if(h.bf.taunt)s.arm+=5;
-    if(h.bf.segen){s.arm+=4+2*(h.segenR||0);const m=1+(8+4*(h.segenR||0))/100;s.dmin*=m;s.dmax*=m}
-    if(h.bf.heulen)s.cd/=1+(15+5*(h.heulR||0))/100;
+    if(h.bf.segen){s.arm+=4+2*(h.segenR||0);const m=1+(8+sl(h.segenR||0,4,2))/100;s.dmin*=m;s.dmax*=m}
+    if(h.bf.heulen)s.cd/=1+(15+sl(h.heulR||0,5,2))/100;
     if(h.bf.owl){s.rng+=40+8*rk(h,2);s.cd/=1.2+.02*rk(h,2)}
     if(h.bf.holy)s.spd*=1.2;
     if(h.bf.whirl)s.spd*=1.3;
@@ -1077,14 +1090,29 @@ function towerStats(t){
   else if(t.spec==='kanone'){cd*=1.6;dmg*=1.5;splash=90}
   else if(t.spec==='frost'){dmg*=.8;slow=2;splash=55}
   else if(t.spec==='arkan'){dmg*=1.2;magic=true;rng+=60}
-  return {dmg,cd,rng,splash,slow,magic,dps:dmg/cd*(splash?1.6:1)};
+  let multi=1,burn=0,freeze=0,slowBonus=0,chain=0,curse=0;
+  switch(t.spec2){
+    case 'scharf':dmg*=2.2;cd*=1.5;rng+=150;break;
+    case 'salve':multi=3;dmg*=.9;break;
+    case 'moerser':splash=150;dmg*=1.6;cd*=1.4;rng+=120;break;
+    case 'brand':burn=dmg*.5;break;
+    case 'eissturm':splash=110;slow=2.5;freeze=.15;break;
+    case 'lanze':splash=0;dmg*=2.5;cd*=1.3;slow=2.5;slowBonus=.5;break;
+    case 'kette':chain=4;dmg*=.9;break;
+    case 'fluch':curse=4;dmg*=1.1;break;
+  }
+  return {dmg,cd,rng,splash,slow,magic,multi,burn,freeze,slowBonus,chain,curse,dps:dmg/cd*(splash?1.6:1)*multi*(chain?2.5:1)};
 }
 const upCost = t => Math.round(S.cfg.turmKosten*Math.pow(1+S.cfg.turmKostenSteigerung/100,t.lvl-1)*(t.kind==='slot'?1.5:1));
+const SPECS2 = {pfeil:{scharf:{n:'Scharfschützenturm',d:'Sehr hoher Einzelschaden, große Reichweite'},salve:{n:'Salventurm',d:'Trifft 3 Ziele gleichzeitig'}},
+  kanone:{moerser:{n:'Mörser',d:'Riesiger Flächenschaden, große Reichweite, langsam'},brand:{n:'Brandkanone',d:'Setzt Gegner in Brand (Schaden über Zeit)'}},
+  frost:{eissturm:{n:'Eissturm',d:'Große Fläche, kann Gegner kurz einfrieren'},lanze:{n:'Frostlanze',d:'Starker Einzelschuss, +50 % gegen verlangsamte Gegner'}},
+  arkan:{kette:{n:'Kettenblitz',d:'Blitz springt auf bis zu 4 Gegner'},fluch:{n:'Fluchturm',d:'Getroffene erleiden 4 s lang 20 % mehr Schaden von allem'}}};
 const SPECS = {pfeil:{n:'Pfeilturm',d:'Sehr schnell, Einzelziel, bevorzugt Flieger'},kanone:{n:'Kanone',d:'Langsam, Flächenschaden'},frost:{n:'Frost',d:'Verlangsamt, kleiner Flächenschaden'},arkan:{n:'Arkan',d:'Ignoriert Rüstung, mehr Reichweite'}};
 
 function newGame(cfg, save, hid, endless){
   cfg = Object.assign({}, DEFAULTS, cfg);
-  cfg.wegeAnzahl = clamp(Math.round(cfg.wegeAnzahl),2,4);
+  cfg.wegeAnzahl = clamp(Math.round(cfg.wegeAnzahl),2,8);
   cfg.startWege = clamp(Math.round(cfg.startWege),1,cfg.wegeAnzahl);
   hid = (save&&save.hid) || hid || 'paladin'; if(!HERO[hid])hid='paladin';
   if(activeLanes.length!==laneIdx(cfg.wegeAnzahl).length) buildWorld(cfg.wegeAnzahl);
@@ -1092,19 +1120,19 @@ function newGame(cfg, save, hid, endless){
     castle:{hp:cfg.burgLP, max:cfg.burgLP, hitT:0}, endless:save?save.endless!==false&&save.endless!==undefined:!!endless, exhaust:false, maxOpen:cfg.startWege, selT:-1,
     lanes: activeLanes.map((i,k)=>({i, name:LANE_DEFS[i].name, pts:LANE_DEFS[i].pts, open:k<cfg.startWege, lock:0, lockT:0, q:[], st:k*.4})),
     enemies:[], proj:[], fx:[], parts:[], floats:[], allies:[], comps:[], timers:[], towers:[], drops:[], stage:0, stageT:0, runT:0, exhaustT:0, saveT:60, bossN:0, bagV:0,
-    hero:{hid,x:CX,y:CY+165,r:16,lvl:1,xp:0,hp:0,mana:0,alive:true,respawn:0,face:1,atkT:0,swing:0,moving:false,anim:0,sk:[0,0,0,0],cd:[0,0,0,0],pts:1,attr:0,at:{hp:0,dmg:0,as:0,mp:0},bag:[null,null,null,null,null,null],bf:{},tick:0,inv:0,stunT:0,slowT:0,autoSk:store.get('hs_auto_'+hid,[false,false,false,false]),autoT:0}};
+    hero:{hid,x:CX,y:CY+165,r:16,lvl:1,xp:0,hp:0,mana:0,alive:true,respawn:0,face:1,atkT:0,swing:0,moving:false,anim:0,sk:[0,0,0,0],cd:[0,0,0,0],pts:1,attr:0,at:{hp:0,dmg:0,as:0,mp:0},bag:[null,null,null,null,null,null,null,null],bf:{},tick:0,inv:0,stunT:0,slowT:0,autoSk:store.get('hs_auto_'+hid,[false,false,false,false]),autoT:0}};
   CASTLE_TOWERS.forEach(d=>S.towers.push({kind:'castle',n:d.n,x:d.x,y:d.y,top:d.top,by:d.by,built:true,lvl:1,spec:null,cdT:rnd(0,1)}));
   S.lanes.forEach((l,k)=>slotPositions(l.i).forEach(([x,y],j)=>S.towers.push({kind:'slot',n:`Bauplatz ${l.name} ${j+1}`,x,y,top:96,by:70,lane:k,built:false,lvl:1,spec:null,cdT:0})));
   const h=S.hero;
   if(save){
     S.wave=save.wave; S.gold=save.gold; S.score=save.score; S.kills=save.kills; S.castle.hp=save.castleHp; S.exhaust=!!save.exhaust; S.maxOpen=save.maxOpen||1;
     save.lanes.forEach((sl,k)=>{if(S.lanes[k]){S.lanes[k].open=sl.open;S.lanes[k].lock=sl.lock;S.lanes[k].lockT=sl.lockT||0}});
-    if(save.hero.bag)h.bag=save.hero.bag.map(x=>x&&ITEMS[x.id]?x:null);
+    if(save.hero.bag){h.bag=save.hero.bag.map(x=>x&&ITEMS[x.id]?x:null);while(h.bag.length<8)h.bag.push(null)}
     if(save.hero.autoSk)h.autoSk=save.hero.autoSk.slice();
     (save.drops||[]).forEach(d=>{if(ITEMS[d.id])S.drops.push({x:d.x,y:d.y,id:d.id,ch:d.ch||1,placed:d.placed,lock:0,t:0})});
-    (save.comps||[]).forEach(sc=>{if(!COMPS[sc.type])return;const c=newComp(sc.type);Object.assign(c,{lvl:sc.lvl,xp:sc.xp,sk:sc.sk.slice(),pts:sc.pts,auto:!!sc.auto});c.hp=Math.min(compStats(c).maxHp,sc.hp||1);S.comps.push(c)});
+    (save.comps||[]).forEach(sc=>{if(!COMPS[sc.type])return;const c=newComp(sc.type);Object.assign(c,{lvl:sc.lvl,xp:sc.xp,sk:sc.sk.slice(),pts:sc.pts,auto:!!sc.auto,attr:sc.attr||0,at:Object.assign({hp:0,dmg:0,as:0,arm:0},sc.at||{})});c.hp=Math.min(compStats(c).maxHp,sc.hp||1);S.comps.push(c)});
     if(S.endless&&save.stage){S.stage=save.stage;S.stageT=save.stageT;S.runT=save.runT;S.exhaustT=save.exhaustT||0;S.bossN=save.bossN||0;S.phase='run'}
-    (save.towers||[]).forEach((st,k)=>{const t=S.towers[k];if(t){t.built=t.kind==='castle'||!!st.built;t.lvl=st.lvl||1;t.spec=st.spec||null}});
+    (save.towers||[]).forEach((st,k)=>{const t=S.towers[k];if(t){t.built=t.kind==='castle'||!!st.built;t.lvl=st.lvl||1;t.spec=st.spec||null;t.spec2=st.spec2||null}});
     Object.assign(h,{lvl:save.hero.lvl,xp:save.hero.xp,sk:save.hero.sk.slice(),pts:save.hero.pts,attr:save.hero.attr||0,at:Object.assign({hp:0,dmg:0,as:0,mp:0},save.hero.at||{})});
     const st=heroStats(h); h.hp=Math.min(st.maxHp,save.hero.hp); h.mana=Math.min(st.maxMana,save.hero.mana);
     S.timer=S.endless?5:cfg.vorbereitung;
@@ -1118,8 +1146,8 @@ function newGame(cfg, save, hid, endless){
 function snapshot(){
   const h=S.hero;
   return {v:2,cfg:S.cfg,hid:h.hid,wave:S.wave,gold:S.gold,score:S.score,kills:S.kills,castleHp:S.castle.hp,exhaust:S.exhaust,maxOpen:S.maxOpen,
-    lanes:S.lanes.map(l=>({open:l.open,lock:l.lock,lockT:l.lockT})),stage:S.stage,stageT:S.stageT,runT:S.runT,exhaustT:S.exhaustT,bossN:S.bossN,towers:S.towers.map(t=>({built:t.built,lvl:t.lvl,spec:t.spec})),
-    hero:{lvl:h.lvl,xp:h.xp,hp:h.hp,mana:h.mana,sk:h.sk,pts:h.pts,attr:h.attr,at:h.at,bag:h.bag,autoSk:h.autoSk},comps:S.comps.map(c=>({type:c.type,lvl:c.lvl,xp:c.xp,hp:c.alive?c.hp:compStats(c).maxHp,sk:c.sk,pts:c.pts,auto:c.auto})),drops:S.drops.filter(d=>d.placed||ITEMS[d.id].c==='b').map(d=>({x:d.x,y:d.y,id:d.id,ch:d.ch||1,placed:d.placed?1:0})),endless:S.endless,date:Date.now()};
+    lanes:S.lanes.map(l=>({open:l.open,lock:l.lock,lockT:l.lockT})),stage:S.stage,stageT:S.stageT,runT:S.runT,exhaustT:S.exhaustT,bossN:S.bossN,towers:S.towers.map(t=>({built:t.built,lvl:t.lvl,spec:t.spec,spec2:t.spec2||null})),
+    hero:{lvl:h.lvl,xp:h.xp,hp:h.hp,mana:h.mana,sk:h.sk,pts:h.pts,attr:h.attr,at:h.at,bag:h.bag,autoSk:h.autoSk},comps:S.comps.map(c=>({type:c.type,lvl:c.lvl,xp:c.xp,hp:c.alive?c.hp:compStats(c).maxHp,sk:c.sk,pts:c.pts,auto:c.auto,attr:c.attr,at:c.at})),drops:S.drops.filter(d=>d.placed||ITEMS[d.id].c==='b').map(d=>({x:d.x,y:d.y,id:d.id,ch:d.ch||1,placed:d.placed?1:0})),endless:S.endless,date:Date.now()};
 }
 function saveGame(){ if(S&&S.state==='play'&&!S.enemies.some(e=>e.boss)) store.set('hs_save', snapshot()); }
 
@@ -1192,6 +1220,7 @@ function floatTxt(x,y,txt,col,size){if(S.floats.length<70)S.floats.push({x,y,txt
 function hurtEnemy(e,amt,magic,show,crit,tower){
   if(e.dead)return;
   if(magic&&!tower)amt*=S.skillMul||1;
+  if(e.curse>0)amt*=1.2;
   const a=magic?amt:amt*armMul(e.d.arm);
   e.hp-=a; e.hitT=.12;
   if(show)floatTxt(e.x+rnd(-6,6),e.y-e.r*2.6,Math.round(a)+(crit?'!':''),crit?'#ff5a3a':magic?'#bfe0ff':'#fff',crit?19:magic?15:13);
@@ -1209,6 +1238,7 @@ function killEnemy(e){
   for(let i=0;i<10;i++)part(e.x,e.y-e.r,rnd(-90,90),rnd(-140,-20),rnd(.4,.8),col,rnd(2,4),300);
 }
 function gainXp(x){
+  if(S.hero.bf&&S.hero.bf.weise)x*=1.5;
   for(const c of S.comps)compXp(c,x*S.cfg.begleiterXP/100);
   const h=S.hero, cap=S.cfg.heldMaxStufe; if(h.lvl>=cap)return; h.xp+=x;
   while(h.lvl<cap&&h.xp>=xpNeed(h.lvl)){
@@ -1345,20 +1375,29 @@ function update(dt){
   // Türme
   for(const t of S.towers){
     if(!t.built)continue; t.cdT-=dt; if(t.cdT>0)continue;
-    const ts=towerStats(t); let tg=null,bd=ts.rng*ts.rng;
-    for(const e of S.enemies){if(e.dead)continue;const d=(e.x-t.x)**2+(e.y-t.y)**2;const pref=t.spec==='pfeil'&&e.fly?.4:1;if(d*pref<bd){bd=d*pref;tg=e}}
-    if(!tg)continue;
+    const ts=towerStats(t);
+    const cands=[];for(const e of S.enemies){if(e.dead)continue;const d=(e.x-t.x)**2+(e.y-t.y)**2;if(d>ts.rng*ts.rng)continue;cands.push([d*(t.spec==='pfeil'&&e.fly?.4:1),e])}
+    if(!cands.length)continue;
+    cands.sort((a,b)=>a[0]-b[0]);
     t.cdT=ts.cd;
     const k=t.spec==='kanone'?'tcannon':t.spec==='frost'?'tfrost':t.spec==='arkan'?'tarcane':'tarrow';
-    S.proj.push({k,x:t.x,y:t.y-t.top,tg,spd:k==='tcannon'?520:k==='tarrow'?900:700,keep:k==='tcannon',onHit:p=>{
-      if(ts.splash){aoe(p.x,p.y+(p.tg&&p.tg.fly?0:24),ts.splash,ts.dmg,ts.slow?e=>e.slow=Math.max(e.slow,ts.slow):null,false,true);addFx('boom',p.x,p.y,.3,{r:ts.splash,frost:!!ts.slow})}
-      else if(p.tg&&!p.tg.dead){hurtEnemy(p.tg,ts.dmg,ts.magic,false,false,true)}}});
+    const onE=e=>{if(e.dead)return;if(ts.burn)(e.dots=e.dots||[]).push({dps:ts.burn,t:4});if(ts.curse)e.curse=ts.curse;if(ts.freeze&&Math.random()<ts.freeze)e.stun=Math.max(e.stun,1);if(ts.slow)e.slow=Math.max(e.slow,ts.slow)};
+    for(const [,tg] of cands.slice(0,ts.multi)){
+    S.proj.push({k,x:t.x,y:t.y-t.top,tg,spd:k==='tcannon'?(t.spec2==='moerser'?420:520):k==='tarrow'?900:700,keep:k==='tcannon',big:t.spec2==='moerser'||t.spec2==='scharf'||t.spec2==='lanze',onHit:p=>{
+      if(ts.splash){aoe(p.x,p.y+(p.tg&&p.tg.fly?0:24),ts.splash,ts.dmg,onE,false,true);addFx('boom',p.x,p.y,.3,{r:ts.splash,frost:!!ts.slow,fire:!!ts.burn})}
+      else if(p.tg&&!p.tg.dead){
+        if(ts.chain){let cur=p.tg;const hit=new Set();for(let j=0;j<ts.chain&&cur;j++){hit.add(cur);hurtEnemy(cur,ts.dmg,true,false,false,true);onE(cur);
+            let nx=null,nd=170;for(const e of S.enemies){if(e.dead||hit.has(e))continue;const d=Math.hypot(e.x-cur.x,e.y-cur.y);if(d<nd){nd=d;nx=e}}
+            if(nx)addFx('bolt',cur.x,cur.y-cur.r,.25,{x2:nx.x,y2:nx.y-nx.r});cur=nx}}
+        else{const tg_=p.tg,m=ts.slowBonus&&tg_.slow>0?1+ts.slowBonus:1;hurtEnemy(tg_,ts.dmg*m,ts.magic,false,false,true);onE(tg_)}}}});
+    }
   }
   // Gegner
   for(const e of S.enemies){
     if(e.dead)continue;
     e.anim+=dt*(e.fly?14:8); e.atk-=dt; e.hitT=Math.max(0,e.hitT-dt); e.lunge=Math.max(0,e.lunge-dt);
     if(e.dots){for(const d of e.dots){d.t-=dt;hurtEnemy(e,d.dps*dt,true,false,false,true)}e.dots=e.dots.filter(d=>d.t>0);if(!e.dots.length)e.dots=null;if(e.dead)continue}
+    if(e.curse>0)e.curse-=dt;
     if(e.stun>0){e.stun-=dt*(e.boss?2:1);continue}
     if(e.slow>0)e.slow-=dt;
     if(e.taunt>0)e.taunt-=dt;
@@ -1472,13 +1511,13 @@ function drawPortal(l){
   }
   ctx.restore();
 }
-function badge(x,y,txt,col){ctx.save();E(ctx,x,y,11,11,'rgba(20,14,8,.9)',col||'#e8c768',2);ctx.fillStyle=col||'#e8c768';ctx.font='bold 12px Georgia';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(txt,x,y+1);ctx.restore()}
+function badge(x,y,txt,col,two){ctx.save();if(two)E(ctx,x,y,14,14,null,col||'#e8c768',1.5);E(ctx,x,y,11,11,'rgba(20,14,8,.9)',col||'#e8c768',2);ctx.fillStyle=col||'#e8c768';ctx.font='bold 12px Georgia';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(txt,x,y+1);ctx.restore()}
 function drawSlot(t){
   const open=S.lanes[t.lane].open;
   if(!t.built){ctx.save();ctx.globalAlpha=.55+.15*Math.sin(T*3);ctx.strokeStyle='#e8c768';ctx.lineWidth=2;ctx.setLineDash([6,5]);ctx.beginPath();ctx.ellipse(t.x,t.y,30,12,0,0,TAU);ctx.stroke();ctx.setLineDash([]);
     ctx.fillStyle='#e8c768';ctx.font='bold 22px Georgia';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('+',t.x,t.y-2);ctx.restore();return}
   drawUnit(SPR.tower[t.spec||'base'],t.x,t.y+6,1,{alpha:open?1:.7});
-  badge(t.x,t.y-t.by,t.lvl,t.spec?SPEC_COL[t.spec]:null);
+  badge(t.x,t.y-t.by,t.lvl,t.spec?SPEC_COL[t.spec]:null,!!t.spec2);
 }
 function render(){
   ctx.setTransform(1,0,0,1,0,0);
@@ -1523,7 +1562,7 @@ function render(){
     if(it.k===0){const t=it.o,img=SPR[t.k][t.v];drawUnit(img,t.x,t.y+6,1,{sc:t.s})}
     else if(it.k===1){ctx.drawImage(SPR.castle,CX-160,CY-196,320,300);
       if(S){if(S.castle.hp<S.castle.max*.5&&Math.random()<.3)part(CX+rnd(-90,90),CY-rnd(60,150),rnd(-10,10),-40,1.4,'rgba(60,55,50,.6)',rnd(6,10),-10);
-        for(const t of S.towers){if(t.kind!=='castle')continue;if(t.spec)glow(ctx,t.x,t.y-t.top,16+2*Math.sin(T*4),SPEC_COL[t.spec],'rgba(0,0,0,0)');badge(t.x,t.y-t.by,t.lvl,t.spec?SPEC_COL[t.spec]:null)}}}
+        for(const t of S.towers){if(t.kind!=='castle')continue;if(t.spec)glow(ctx,t.x,t.y-t.top,16+2*Math.sin(T*4),SPEC_COL[t.spec],'rgba(0,0,0,0)');badge(t.x,t.y-t.by,t.lvl,t.spec?SPEC_COL[t.spec]:null,!!t.spec2)}}}
     else if(it.k===4)drawPortal(it.o);
     else if(it.k===2)drawEnemy(it.o);
     else if(it.k===5)drawSlot(it.o);
@@ -1541,7 +1580,7 @@ function render(){
       else if(p.k==='poison'){ctx.rotate(p.ang);L(ctx,-12,0,8,0,'#6a4a2a',2);P(ctx,[8,-3,15,0,8,3],'#7aff5a');glow(ctx,10,0,7,'rgba(120,255,90,.8)','rgba(60,200,40,0)')}
       else if(p.k==='fire'){glow(ctx,0,0,12,'rgba(255,230,140,1)','rgba(255,90,0,0)');E(ctx,0,0,4,4,'#fff3c0')}
       else if(p.k==='fireball'){glow(ctx,0,0,24,'rgba(255,230,140,1)','rgba(255,70,0,0)');E(ctx,0,0,9,9,'#ffcc5a','#fff3c0',2)}
-      else if(p.k==='tcannon'){E(ctx,0,0,6,6,'#1a1a20','#5a5a62',1.5)}
+      else if(p.k==='tcannon'){const r_=p.big?10:6;E(ctx,0,0,r_,r_,'#1a1a20','#5a5a62',1.5)}
       else if(p.k==='tfrost'){ctx.rotate(p.ang);glow(ctx,0,0,10,'rgba(200,250,255,.9)','rgba(100,200,255,0)');P(ctx,[-7,0,0,-4,8,0,0,4],'#e8ffff')}
       else if(p.k==='tarcane'){glow(ctx,0,0,12,'rgba(230,170,255,1)','rgba(150,60,255,0)');E(ctx,0,0,4,4,'#fff')}
       ctx.restore()}
@@ -1554,6 +1593,7 @@ function render(){
         else E(ctx,f.x,f.y,10+p*r*.6,10+p*r*.6,'rgba(190,220,255,.5)','#fff',2);ctx.restore()}
       else if(f.k==='fall'){ctx.save();const yy=f.y-(1-p)*(f.big?420:300);if(f.rock){E(ctx,f.x,yy,16,13,'#7a6a52','#2a2014',2)}else if(f.fireb){glow(ctx,f.x,yy,20,'rgba(255,220,120,1)','rgba(255,60,0,0)');E(ctx,f.x,yy,6,6,'#ffcc5a')}else if(f.big){glow(ctx,f.x+(1-p)*120,yy,40,'rgba(255,220,120,1)','rgba(255,60,0,0)');E(ctx,f.x+(1-p)*120,yy,16,16,'#5a3020','#ffb050',3)}
         else{glow(ctx,f.x,yy,16,'rgba(230,245,255,1)','rgba(120,180,255,0)');ctx.globalAlpha=.4;L(ctx,f.x,yy,f.x,yy-50,'#cfe8ff',3)}ctx.restore()}
+      else if(f.k==='bolt'){ctx.save();ctx.globalAlpha=1-p;ctx.strokeStyle='#e0b0ff';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(f.x,f.y);const n=5;for(let q=1;q<n;q++){ctx.lineTo(f.x+(f.x2-f.x)*q/n+rnd(-8,8),f.y+(f.y2-f.y)*q/n+rnd(-8,8))}ctx.lineTo(f.x2,f.y2);ctx.stroke();ctx.restore()}
       else if(f.k==='dash'){ctx.save();for(let k=0;k<5;k++){const q=k/4;drawUnit(SPR['h_'+S.hero.hid],f.x+(f.x2-f.x)*q,f.y+(f.y2-f.y)*q,f.face,{alpha:(1-p)*.35})}ctx.restore()}}
     for(const p of S.parts){ctx.globalAlpha=Math.max(0,p.life/p.max);ctx.fillStyle=p.col;ctx.fillRect(p.x-p.size/2,p.y-p.size/2,p.size,p.size)}
     ctx.globalAlpha=1;
@@ -1585,6 +1625,7 @@ function drawEnemy(e){
   const top=e.y-(e.boss?e.r*3.2:e.r*3)-(e.t==='golem'?16:0)-(e.fly?(e.boss?40:30):0);
   if(e.stun>0){for(let i=0;i<3;i++){const a=T*6+i*2.1;E(ctx,e.x+Math.cos(a)*10,top+Math.sin(a)*3,2.2,2.2,'#ffe48a')}}
   if(e.taunt>0){ctx.fillStyle='#ff6a4a';ctx.font='bold 13px Georgia';ctx.textAlign='center';ctx.fillText('!',e.x+e.r,top)}
+  if(e.curse>0){ctx.globalAlpha=.55;E(ctx,e.x,e.y+3,e.r+7,(e.r+7)*.4,null,'#c070ff',2);ctx.globalAlpha=1}
   if(e.slow>0&&!e.stun){ctx.globalAlpha=.55;E(ctx,e.x,e.y+3,e.r+4,(e.r+4)*.4,null,'#8ad8ff',2);ctx.globalAlpha=1}
   if(e.hitT>0){ctx.globalAlpha=e.hitT*4;E(ctx,e.x,e.y-e.r*1.5-(e.fly?30:0),e.r*1.1,e.r*1.3,'rgba(255,255,255,.35)');ctx.globalAlpha=1}
 }
@@ -1742,7 +1783,7 @@ let confirmLane=-1, confirmTO=0;
 function renderLanes(){
   const c=S.cfg, m=mult(), oc=openCount();
   $('lanesInfo').textContent=`Offen: ${oc} von ${S.lanes.length}. Aktueller Bonus: +${Math.round((m-1)*100)} % Gold, Erfahrung und Punkte. Jeder weitere Weg: +${c.bonusProWeg} %. `+(S.endless?'Neu geöffnete Wege liefern sofort Gegner.':'Neu geöffnete Wege werden ab der nächsten Welle benutzt.');
-  $('lanesList').innerHTML=S.lanes.map((l,k)=>{
+  $('lanesList').innerHTML=S.lanes.map((l,k)=>[l,k]).sort((a,b)=>COMPASS.indexOf(a[0].i)-COMPASS.indexOf(b[0].i)).map(([l,k])=>{
     let st,btn,sub='';
     if(l.open){st='<span class="st-open">Offen</span>';
       let dis='',why='';
@@ -1771,28 +1812,37 @@ $('lanesList').addEventListener('click',ev=>{
 /* ---------- Turm-Fenster ---------- */
 function renderTowers(scroll){
   const c=S.cfg;
-  $('towerInfo').innerHTML=`<span class="gold">${Math.floor(S.gold)}</span> Gold verfügbar. Ab Stufe ${c.turmSpezAb} wählst du eine Spezialisierung, maximal Stufe ${c.turmMaxStufe}.`;
-  $('towerList').innerHTML=S.towers.map((t,i)=>{
+  $('towerInfo').innerHTML=`<span class="gold">${Math.floor(S.gold)}</span> Gold verfügbar. Spezialisierung ab Stufe ${c.turmSpezAb}, zweite ab Stufe ${c.turmSpez2Ab}, maximal Stufe ${c.turmMaxStufe}.`;
+  const row=(t,i)=>{
     const sel=S.selT===i?' sel':'';
     if(!t.built){const lane=S.lanes[t.lane];const p=c.bauplatzPreis;
       return `<div class="tw${sel}" id="tw${i}"><div><b>${t.n}</b><small>Noch kein Turm${lane.open?'':' · Weg geschlossen, hier kommen gerade keine Gegner'}</small></div><div class="acts"><button data-ta="build" data-ti="${i}" ${S.gold<p?'disabled':''}>Bauen · ${p} Gold</button><button data-ta="show" data-ti="${i}">Zeigen</button></div></div>`}
-    const ts=towerStats(t), maxed=t.lvl>=c.turmMaxStufe, needSpec=!t.spec&&t.lvl+1>=c.turmSpezAb&&!maxed, cost=upCost(t);
-    const info=`Stufe ${t.lvl}${t.spec?' · '+SPECS[t.spec].n:''} · ${Math.round(ts.dmg)} Schaden alle ${de(ts.cd,2)} s · Reichweite ${Math.round(ts.rng)}${t.kind==='slot'&&!S.lanes[t.lane].open?' · Weg geschlossen':''}`;
+    const ts=towerStats(t), maxed=t.lvl>=c.turmMaxStufe, needSpec=!t.spec&&t.lvl+1>=c.turmSpezAb&&!maxed, needSpec2=t.spec&&!t.spec2&&t.lvl+1>=c.turmSpez2Ab&&!maxed, cost=upCost(t);
+    const sn=(t.spec?' · '+SPECS[t.spec].n:'')+(t.spec2?' → '+SPECS2[t.spec][t.spec2].n:'');
+    const info=`Stufe ${t.lvl}${sn} · ${Math.round(ts.dmg)} Schaden alle ${de(ts.cd,2)} s${ts.multi>1?' · '+ts.multi+' Ziele':''} · Reichweite ${Math.round(ts.rng)}${t.kind==='slot'&&!S.lanes[t.lane].open?' · Weg geschlossen':''}`;
     let acts=`<button data-ta="show" data-ti="${i}">Zeigen</button>`;
     if(maxed)acts=`<button disabled>Max. Stufe</button>`+acts;
-    else if(!needSpec)acts=`<button data-ta="up" data-ti="${i}" ${S.gold<cost?'disabled':''}>Stufe ${t.lvl+1} · ${cost} Gold</button>`+acts;
+    else if(!needSpec&&!needSpec2)acts=`<button data-ta="up" data-ti="${i}" ${S.gold<cost?'disabled':''}>Stufe ${t.lvl+1} · ${cost} Gold</button>`+acts;
     let specs='';
     if(needSpec)specs=`<div class="specs">${Object.keys(SPECS).map(k=>`<button data-ta="spec" data-ti="${i}" data-sp="${k}" ${S.gold<cost?'disabled':''}><span style="color:${SPEC_COL[k]}">${SPECS[k].n}</span> · ${cost} Gold<small>${SPECS[k].d}</small></button>`).join('')}</div>`;
+    if(needSpec2){const o=SPECS2[t.spec];specs=`<div class="specs">${Object.keys(o).map(k=>`<button data-ta="spec2" data-ti="${i}" data-sp="${k}" ${S.gold<cost?'disabled':''}><span style="color:${SPEC_COL[t.spec]}">${o[k].n}</span> · ${cost} Gold<small>${o[k].d}</small></button>`).join('')}</div>`}
     return `<div class="tw${sel}" id="tw${i}"><div><b>${t.n}</b><small>${info}</small></div><div class="acts">${acts}</div>${specs}</div>`;
-  }).join('');
+  };
+  let html='<h3 class="tgh">Burgtürme</h3>'+S.towers.map((t,i)=>t.kind==='castle'?row(t,i):'').join('');
+  html+='<h3 class="tgh tgw">Türme an den Wegen</h3>';
+  const order=S.lanes.map((l,k)=>k).sort((a,b)=>COMPASS.indexOf(S.lanes[a].i)-COMPASS.indexOf(S.lanes[b].i));
+  html+=order.map(k=>{const l=S.lanes[k];const rows=S.towers.map((t,i)=>t.kind==='slot'&&t.lane===k?row(t,i):'').join('');
+    return `<div class="tgl${l.open?'':' shut'}"><div class="tgn">${l.name}${l.open?'':' · geschlossen'}</div>${rows}</div>`}).join('');
+  $('towerList').innerHTML=html;
   if(scroll&&S.selT>=0){const el=$('tw'+S.selT);if(el)el.scrollIntoView({block:'center'})}
 }
 $('towerList').addEventListener('click',ev=>{
   const b=ev.target.closest('button[data-ta]'); if(!b||b.disabled)return; const i=+b.dataset.ti, t=S.towers[i], a=b.dataset.ta;
   if(a==='show'){showScreen(null);S.selT=i;setTimeout(()=>{if(S&&S.selT===i)S.selT=-1},2500);return}
-  if(a==='build'&&!t.built&&S.gold>=S.cfg.bauplatzPreis){S.gold-=S.cfg.bauplatzPreis;t.built=true;t.lvl=1;t.spec=null;t.cdT=.5;banner('Turm gebaut',t.n)}
+  if(a==='build'&&!t.built&&S.gold>=S.cfg.bauplatzPreis){S.gold-=S.cfg.bauplatzPreis;t.built=true;t.lvl=1;t.spec=null;t.spec2=null;t.cdT=.5;banner('Turm gebaut',t.n)}
   if(a==='up'&&t.built&&S.gold>=upCost(t)){S.gold-=upCost(t);t.lvl++}
   if(a==='spec'&&t.built&&!t.spec&&S.gold>=upCost(t)){S.gold-=upCost(t);t.lvl++;t.spec=b.dataset.sp;banner(SPECS[t.spec].n,t.n)}
+  if(a==='spec2'&&t.built&&t.spec&&!t.spec2&&S.gold>=upCost(t)){S.gold-=upCost(t);t.lvl++;t.spec2=b.dataset.sp;banner(SPECS2[t.spec][t.spec2].n,t.n)}
   S.selT=i; renderTowers(false); hudFull();
 });
 function openTowers(i){S.selT=i==null?-1:i;renderTowers(true);showScreen('towerP')}
@@ -1870,7 +1920,19 @@ const ITEMS={
   drachenherz:{n:'Drachenherz',c:'b',g:'heart4',st:{reg:25}},
   schattenumhang:{n:'Schattenumhang',c:'b',g:'cloak',st:{spd:50,as:20}},
   sanduhr:{n:'Ewige Sanduhr',c:'b',g:'hourglass',st:{cdr:25}},
-  verderberkrone:{n:'Krone des Verderbers',c:'b',g:'crown4',st:{dmg:30,skill:30,hp:800}}
+  verderberkrone:{n:'Krone des Verderbers',c:'b',g:'crown4',st:{dmg:30,skill:30,hp:800}},
+  doppelaxt:{n:'Doppelaxt',c:'w',p:1100,g:'axe3',st:{dmg:45}},
+  schattendolch:{n:'Schattendolch',c:'w',p:700,g:'dagger3',st:{as:25,ls:6}},
+  schuppen:{n:'Schuppenpanzer',c:'a',p:750,g:'armor4',st:{arm:8,hp:250}},
+  waechterhelm:{n:'Wächterhelm',c:'a',p:500,g:'helm',st:{arm:4,red:5,hp:150}},
+  mondstein:{n:'Mondstein',c:'z',p:600,g:'moon',st:{mana:250,mreg:3}},
+  falkenfeder:{n:'Falkenfeder',c:'z',p:450,g:'feather2',st:{as:12,spd:30}},
+  weisheitselixier:{n:'Elixier der Weisheit',c:'t',p:200,g:'potion_g',use:'xp',d:'60 s lang +50 % Erfahrung (auch für den Begleiter). Bis zu 5 pro Platz.'},
+  rueckkehr:{n:'Schriftrolle der Rückkehr',c:'t',p:100,g:'scroll',use:'recall',d:'Teleportiert deinen Helden und Begleiter sofort zur Burg. Bis zu 5 pro Platz.'},
+  schattenklinge:{n:'Schattenklinge',c:'r',p:450,g:'dagger4',st:{as:40,ls:12,dmg:10},rec:['schattendolch','dolch']},
+  drachenpanzer:{n:'Drachenpanzer',c:'r',p:550,g:'armor5',st:{arm:14,hp:600,red:10},rec:['schuppen','waechterhelm']},
+  sturmauge:{n:'Auge des Sturms',c:'b',g:'eye',st:{skill:25,as:20}},
+  titanenblut:{n:'Titanenblut',c:'b',g:'heart5',st:{hp:1000,reg:10}}
 };
 const ST_N={dmg:v=>`+${v} Schaden`,hp:v=>`+${v} LP`,mana:v=>`+${v} Mana`,arm:v=>`+${v} Rüstung`,as:v=>`+${v} % Angriffstempo`,reg:v=>`+${de(v)} LP/s`,mreg:v=>`+${de(v)} Mana/s`,spd:v=>`+${v} Tempo`,skill:v=>`+${v} % Fähigkeitsschaden`,cdr:v=>`−${v} % Abklingzeit`,ls:v=>`${v} % Lebensraub`,gold:v=>`+${v} % Gold`,red:v=>`${v} % weniger erlittener Schaden`,dmgP:v=>`+${v} % Schaden`};
 const itemDesc=id=>{const it=ITEMS[id];return it.use?it.d:Object.entries(it.st).map(([k,v])=>ST_N[k](v)).join(', ')};
@@ -1919,6 +1981,16 @@ function drawGlyph(x,g){
   case 'gem2':P(x,[32,6,52,26,32,58,12,26],'#a8784a','#000',1.5);P(x,[32,6,40,26,32,58,24,26],'rgba(255,255,255,.25)');break;
   case 'heart4':x.fillStyle='#d81a2a';x.beginPath();x.moveTo(32,56);x.bezierCurveTo(2,34,12,6,32,22);x.bezierCurveTo(52,6,62,34,32,56);x.fill();x.strokeStyle='#ffb040';x.lineWidth=2;x.stroke();break;
   case 'cloak':P(x,[24,8,40,8,56,58,32,50,8,58],'#2a2440','#000',1.5);L(x,24,10,40,10,'#9a5aff',3);break;
+  case 'axe3':L(x,32,58,32,10,D,5);P(x,[32,12,54,6,56,30,32,26],M,'#000',1.5);P(x,[32,12,10,6,8,30,32,26],M,'#000',1.5);break;
+  case 'dagger3':case 'dagger4':L(x,22,42,46,18,g==='dagger4'?'#b08aff':'#5a5a6a',5);L(x,18,36,28,46,g==='dagger4'?Au:'#2a2a30',4);L(x,14,50,22,42,'#1a1a1a',5);if(g==='dagger4')glow(x,40,24,14,'rgba(170,120,255,.6)','rgba(0,0,0,0)');break;
+  case 'armor4':case 'armor5':P(x,[14,18,26,10,38,10,50,18,46,54,18,54],g==='armor5'?'#7a3aaa':'#3a7a5a','#000',1.5);for(let r_=0;r_<4;r_++)for(let c_=0;c_<3;c_++)E(x,22+c_*10,22+r_*8,4,3,null,'rgba(255,255,255,.3)',1);break;
+  case 'helm':P(x,[14,40,14,26,22,12,42,12,50,26,50,40,40,40,40,30,24,30,24,40],'#a8b0bc','#000',1.5);L(x,32,12,32,30,'#5a6068',3);break;
+  case 'moon':E(x,32,32,20,20,'#e8ecff','#000',1.5);E(x,40,26,16,16,ITEM_COL.z[0]);break;
+  case 'feather2':x.beginPath();x.moveTo(14,58);x.quadraticCurveTo(12,20,50,6);x.quadraticCurveTo(48,40,14,58);x.fillStyle='#c8b090';x.fill();x.strokeStyle='#5a4028';x.lineWidth=2;x.stroke();break;
+  case 'potion_g':x.fillStyle='#8a6a4a';x.fillRect(27,6,10,9);E(x,32,38,17,18,'#3ac85a','#000',1.5);E(x,26,32,4,7,'rgba(255,255,255,.4)');break;
+  case 'scroll':x.fillStyle='#e8dcb0';x.fillRect(14,14,36,36);x.strokeStyle='#000';x.lineWidth=1.5;x.strokeRect(14,14,36,36);E(x,14,32,5,19,'#c8b080','#000',1.2);E(x,50,32,5,19,'#c8b080','#000',1.2);for(let q=0;q<4;q++)L(x,20,22+q*7,44,22+q*7,'#7a6a4a',1.5);break;
+  case 'eye':E(x,32,32,24,14,'#e8f4ff','#000',1.5);E(x,32,32,10,10,'#5ab8ff');E(x,32,32,4,4,'#000');break;
+  case 'heart5':x.fillStyle='#8a1010';x.beginPath();x.moveTo(32,56);x.bezierCurveTo(2,34,12,6,32,22);x.bezierCurveTo(52,6,62,34,32,56);x.fill();x.strokeStyle=Au;x.lineWidth=2.5;x.stroke();break;
   case 'hourglass':x.fillStyle=Au;x.fillRect(14,6,36,6);x.fillRect(14,52,36,6);P(x,[18,12,46,12,34,32,46,52,18,52,30,32],'rgba(200,230,255,.7)','#000',1.5);P(x,[24,46,40,46,32,38],'#e8c050');break;
   }
 }
@@ -1947,6 +2019,8 @@ function useSlot(i){
   if(it.use==='bigheal'){if(!h.alive)return;const a=Math.round(300+st.maxHp*.6);h.hp=Math.min(st.maxHp,h.hp+a);floatTxt(h.x,h.y-90,'+'+a,'#8aff8a',17);addFx('light',h.x,h.y,1)}
   if(it.use==='shield'){if(!h.alive)return;h.bf.schutz=10;floatTxt(h.x,h.y-90,'Schutz!','#d8dce4',16)}
   if(it.use==='rage'){if(!h.alive)return;h.bf.zorn=15;floatTxt(h.x,h.y-90,'Zorn!','#ff9a3a',16)}
+  if(it.use==='xp'){if(!h.alive)return;h.bf.weise=60;floatTxt(h.x,h.y-90,'+50 % Erfahrung','#8aff8a',15)}
+  if(it.use==='recall'){if(!h.alive)return;h.x=CX;h.y=CY+165;for(const c of S.comps)if(c.alive){c.x=CX-40;c.y=CY+175}addFx('light',h.x,h.y,1);floatTxt(h.x,h.y-90,'Zurück zur Burg','#bfe8ff',15)}
   if(it.use==='repair'){const a=Math.round(S.castle.max*.2);S.castle.hp=Math.min(S.castle.max,S.castle.hp+a);floatTxt(CX,CY-200,'Burg +'+a,'#8aff8a',18);for(let k=0;k<20;k++)part(CX+rnd(-120,120),CY-rnd(20,150),0,-40,.8,'#e8d8a0',4,-10)}
   sl.ch--;if(sl.ch<=0)h.bag[i]=null;bagChanged();
 }
@@ -2014,7 +2088,7 @@ const BOSSES=[
   {id:'drache',n:'Schattendrache',hp:1300,dmg:34,cd:1.6,spd:85,rng:60,arm:5,r:34,fly:1,abs:['breath','firerain'],abCd:6,drop:'drachenschuppe',drop2:'drachenherz'}
 ];
 const ENDBOSS={id:'verderber',n:'Der Verderber',hp:2500,dmg:45,cd:1.5,spd:65,rng:46,arm:8,r:40,abs:['stomp','rock'],abCd:5,end:1,drop:'verderberherz',drop2:'verderberkrone'};
-function bossDrop(b){if(!b.end&&Math.random()<.3){const pool=['phoenix','muenze','schattenumhang','sanduhr'];return pool[(Math.random()*pool.length)|0]}return Math.random()<.5?b.drop:b.drop2}
+function bossDrop(b){if(!b.end&&Math.random()<.3){const pool=['phoenix','muenze','schattenumhang','sanduhr','sturmauge','titanenblut'];return pool[(Math.random()*pool.length)|0]}return Math.random()<.5?b.drop:b.drop2}
 function spawnBoss(def){
   const open=S.lanes.filter(l=>l.open),l=open[(Math.random()*open.length)|0]||S.lanes[0],[sx,sy]=l.pts[0],c=S.cfg,n=lvlN();
   const hp=def.hp*lpMul()*c.bossLP/100;
@@ -2037,35 +2111,37 @@ function bossAbility(e,ab){
 }
 
 /* ---------- Begleiter ---------- */
+const sl=(r,a,b)=>a*Math.min(r,4)+b*Math.max(0,r-4);
 const COMPS={
   wolf:{n:'Wolf',p:400,role:'Schnell, Nahkampf, viel Schaden',r:14,b:{hp:420,hpL:45,dmin:16,dmax:22,dmgL:3,arm:2,armL:.4,spd:270,rng:58,cd:.8,cdL:.006},
-    skills:[{n:'Biss',ic:'cbite',max:5,cd:6,txt:r=>`Beißt zu: ${40+30*r} Schaden plus Blutung (${10+8*r} Schaden/s für 4 s).`},
-            {n:'Heulen',ic:'chowl',max:5,cd:18,txt:r=>`Held und Wolf greifen 8 s lang ${15+5*r} % schneller an.`},
-            {n:'Kritische Bisse',ic:'ccrit',max:5,passive:1,txt:r=>`Passiv: ${10+4*r} % Chance auf doppelten Schaden.`}]},
+    skills:[{n:'Biss',ic:'cbite',max:10,cd:6,txt:r=>`Beißt zu: ${40+30*r} Schaden plus Blutung (${10+8*r} Schaden/s für 4 s).`},
+            {n:'Heulen',ic:'chowl',max:10,cd:18,txt:r=>`Held und Wolf greifen 8 s lang ${15+sl(r,5,2)} % schneller an.`},
+            {n:'Kritische Bisse',ic:'ccrit',max:10,passive:1,txt:r=>`Passiv: ${10+sl(r,4,2)} % Chance auf doppelten Schaden.`}]},
   soeldner:{n:'Söldner',p:500,role:'Tank, viel Leben, lenkt Gegner ab',r:15,b:{hp:650,hpL:75,dmin:14,dmax:18,dmgL:2.4,arm:5,armL:.7,spd:225,rng:60,cd:1.1,cdL:.006},
-    skills:[{n:'Schildstoß',ic:'cbash',max:5,cd:8,txt:r=>`${35+30*r} Schaden und ${de(1+.15*r,2)} s Betäubung.`},
-            {n:'Spott',ic:'taunt',max:5,cd:12,txt:r=>`Gegner im Umkreis greifen ${de(2.5+.3*r)} s lang nur den Söldner an.`},
-            {n:'Abhärtung',ic:'stone',max:5,passive:1,txt:r=>`Passiv: +${3+2*r} Rüstung und ${10+3*r} % weniger erlittener Schaden.`}]},
+    skills:[{n:'Schildstoß',ic:'cbash',max:10,cd:8,txt:r=>`${35+30*r} Schaden und ${de(1+sl(r,.15,.05),2)} s Betäubung.`},
+            {n:'Spott',ic:'taunt',max:10,cd:12,txt:r=>`Gegner im Umkreis greifen ${de(2.5+sl(r,.3,.1))} s lang nur den Söldner an.`},
+            {n:'Abhärtung',ic:'stone',max:10,passive:1,txt:r=>`Passiv: +${3+2*r} Rüstung und ${10+sl(r,3,1)} % weniger erlittener Schaden.`}]},
   schuetzin:{n:'Bogenschützin',p:500,role:'Fernkampf, trifft mehrere Ziele',r:13,b:{hp:360,hpL:38,dmin:15,dmax:20,dmgL:2.8,arm:1,armL:.3,spd:240,rng:270,cd:1,cdL:.008,shot:'arrow'},
-    skills:[{n:'Mehrfachschuss',ic:'arrows',max:5,cd:7,txt:r=>`Schießt auf bis zu 3 Gegner, je ${35+28*r} Schaden.`},
-            {n:'Giftpfeil',ic:'cpoison',max:5,cd:9,txt:r=>`${30+20*r} Schaden plus Gift (${8+7*r} Schaden/s für 5 s), verlangsamt.`},
-            {n:'Scharfschützin',ic:'owl',max:5,passive:1,txt:r=>`Passiv: +${30+15*r} Reichweite und +${8+4*r} % Schaden – für sie selbst und deinen Helden (Reichweite nur bei Fernkampf-Helden).`}]},
+    skills:[{n:'Mehrfachschuss',ic:'arrows',max:10,cd:7,txt:r=>`Schießt auf bis zu 3 Gegner, je ${35+28*r} Schaden.`},
+            {n:'Giftpfeil',ic:'cpoison',max:10,cd:9,txt:r=>`${30+20*r} Schaden plus Gift (${8+7*r} Schaden/s für 5 s), verlangsamt.`},
+            {n:'Scharfschützin',ic:'owl',max:10,passive:1,txt:r=>`Passiv: +${30+sl(r,15,5)} Reichweite und +${8+sl(r,4,2)} % Schaden – für sie selbst und deinen Helden (Reichweite nur bei Fernkampf-Helden).`}]},
   priesterin:{n:'Priesterin',p:600,role:'Heilt und stärkt deinen Helden',r:13,b:{hp:340,hpL:36,dmin:9,dmax:13,dmgL:1.6,arm:1,armL:.3,spd:240,rng:250,cd:1.3,cdL:.006,shot:'holybolt'},
-    skills:[{n:'Heilung',ic:'cross',max:5,cd:8,txt:r=>`Heilt den Helden um ${80+70*r} LP, sobald er verletzt ist.`},
-            {n:'Segen',ic:'holy',max:5,cd:20,txt:r=>`Held bekommt 10 s lang +${4+2*r} Rüstung und +${8+4*r} % Schaden.`},
-            {n:'Aura der Erneuerung',ic:'caura',max:5,passive:1,txt:r=>`Passiv: In ihrer Nähe regeneriert der Held +${de(2+2*r)} LP/s und +${de(.5+.5*r)} Mana/s.`}]}
+    skills:[{n:'Heilung',ic:'cross',max:10,cd:8,txt:r=>`Heilt den Helden um ${80+70*r} LP, sobald er verletzt ist.`},
+            {n:'Segen',ic:'holy',max:10,cd:20,txt:r=>`Held bekommt 10 s lang +${4+2*r} Rüstung und +${8+sl(r,4,2)} % Schaden.`},
+            {n:'Aura der Erneuerung',ic:'caura',max:10,passive:1,txt:r=>`Passiv: In ihrer Nähe regeneriert der Held +${de(2+2*r)} LP/s und +${de(.5+.5*r)} Mana/s.`}]}
 };
 const compReq=r=>1+2*r;
 const compPrice=t=>Math.round(COMPS[t].p*S.cfg.begleiterPreise/100);
 let confirmHire=null;
-function newComp(type){const h=S.hero;return {comp:1,type,x:h.x-40,y:h.y+20,r:COMPS[type].r,lvl:1,xp:0,hp:1,alive:true,respawn:0,face:1,anim:0,atkT:0,swing:0,hitT:0,sk:[0,0,0],cd:[0,0,0],pts:1,auto:true,howl:0}}
+function newComp(type){const h=S.hero;return {comp:1,attr:0,at:{hp:0,dmg:0,as:0,arm:0},type,x:h.x-40,y:h.y+20,r:COMPS[type].r,lvl:1,xp:0,hp:1,alive:true,respawn:0,face:1,anim:0,atkT:0,swing:0,hitT:0,sk:[0,0,0],cd:[0,0,0],pts:1,auto:true,howl:0}}
 function compStats(c){const d=COMPS[c.type],b=d.b,l=c.lvl-1;
   const s={maxHp:Math.round(b.hp+b.hpL*l),dmin:b.dmin+b.dmgL*l,dmax:b.dmax+b.dmgL*l,arm:b.arm+b.armL*l,spd:b.spd,rng:b.rng,cd:Math.max(.4,b.cd-b.cdL*l),red:0,crit:0};
   const p=c.sk[2];if(p){const r=p-1;
-    if(c.type==='wolf')s.crit=(10+4*r)/100;
-    if(c.type==='soeldner'){s.arm+=3+2*r;s.red=(10+3*r)/100}
-    if(c.type==='schuetzin'){s.rng+=30+15*r;const m=1+(8+4*r)/100;s.dmin*=m;s.dmax*=m}}
-  if(c.howl>0)s.cd/=1+(15+5*Math.max(0,c.sk[1]-1))/100;
+    if(c.type==='wolf')s.crit=(10+sl(r,4,2))/100;
+    if(c.type==='soeldner'){s.arm+=3+2*r;s.red=(10+sl(r,3,1))/100}
+    if(c.type==='schuetzin'){s.rng+=30+sl(r,15,5);const m=1+(8+sl(r,4,2))/100;s.dmin*=m;s.dmax*=m}}
+  if(c.howl>0)s.cd/=1+(15+sl(Math.max(0,c.sk[1]-1),5,2))/100;
+  const at=c.at;if(at){s.maxHp+=at.hp*60;s.dmin+=at.dmg*3;s.dmax+=at.dmg*3;s.cd/=1+.03*at.as;s.arm+=at.arm}
   return s}
 function hireComp(type){
   S.comps.forEach(o=>o.gone=1);S.comps=[newComp(type)];const c=S.comps[0];c.hp=compStats(c).maxHp;
@@ -2076,14 +2152,20 @@ function hireComp(type){
 function compXp(c,x){
   if(c.lvl>=S.cfg.heldMaxStufe)return;c.xp+=x;
   while(c.lvl<S.cfg.heldMaxStufe&&c.xp>=xpNeed(c.lvl)){c.xp-=xpNeed(c.lvl);const a=compStats(c);c.lvl++;
-    if(c.sk.some((v,i)=>v<COMPS[c.type].skills[i].max))c.pts++;
+    if(c.sk.some((v,i)=>v<COMPS[c.type].skills[i].max))c.pts++; else c.attr++;
     const b=compStats(c);if(c.alive)c.hp=Math.min(b.maxHp,c.hp+(b.maxHp-a.maxHp)+b.maxHp*.25);
     if(c.alive)floatTxt(c.x,c.y-70,'Stufe '+c.lvl,'#8ac0ff',14)}
+  compConvert(c);
   if(c.auto)compAutoSpend(c);
 }
+function compMaxed(c){return c.sk.every((v,i)=>v>=COMPS[c.type].skills[i].max)}
+function compConvert(c){if(c.pts>0&&compMaxed(c)){c.attr+=c.pts;c.pts=0}}
+function compAttr(c,k){if(c.attr<=0)return;const a=compStats(c);c.at[k]++;c.attr--;const b=compStats(c);if(c.alive)c.hp+=b.maxHp-a.maxHp}
 function compCanLearn(c,i){const s=COMPS[c.type].skills[i];return c.pts>0&&c.sk[i]<s.max&&c.lvl>=compReq(c.sk[i])}
-function compLearn(c,i){if(!compCanLearn(c,i))return false;c.sk[i]++;c.pts--;if(i===2&&c.type!=='priesterin'){}return true}
-function compAutoSpend(c){let guard=20;while(c.pts>0&&guard--){let best=-1;for(const i of [0,1,2]){if(compCanLearn(c,i)&&(best<0||c.sk[i]<c.sk[best]))best=i}if(best<0)break;compLearn(c,best)}}
+function compLearn(c,i){if(!compCanLearn(c,i))return false;c.sk[i]++;c.pts--;return true}
+function compAutoSpend(c){let guard=40;while(c.pts>0&&guard--){let best=-1;for(const i of [0,1,2]){if(compCanLearn(c,i)&&(best<0||c.sk[i]<c.sk[best]))best=i}if(best<0)break;compLearn(c,best)}compConvert(c);
+  let g2=500;while(c.attr>0&&g2--){const k=CATTR.reduce((m,a)=>c.at[a.k]<c.at[m.k]?a:m,CATTR[0]).k;compAttr(c,k)}}
+const CATTR=[{k:'hp',n:'Leben',d:'+60 maximale LP',t:v=>`+${v*60} LP`},{k:'dmg',n:'Schaden',d:'+3 Angriffsschaden',t:v=>`+${v*3} Schaden`},{k:'as',n:'Angriffstempo',d:'+3 % schnellere Angriffe',t:v=>`+${v*3} % Angriffstempo`},{k:'arm',n:'Rüstung',d:'+1 Rüstung',t:v=>`+${v} Rüstung`}];
 function hurtComp(c,a,src){
   if(!c.alive)return;const st=compStats(c);a*=armMul(st.arm)*(1-st.red);c.hp-=a;c.hitT=.15;
   if(c.hp<=0){c.hp=0;c.alive=false;c.respawn=S.cfg.begleiterWB+c.lvl;floatTxt(c.x,c.y-60,COMPS[c.type].n+' gefallen','#ff9a7a',14);
@@ -2098,9 +2180,9 @@ function compCast(c,tg){
       if(i===0&&tg&&dTg<75){hurtEnemy(tg,40+30*r,true,true,false,true);if(!tg.dead)(tg.dots=tg.dots||[]).push({dps:10+8*r,t:4});ok=true}
       if(i===1&&tg&&h.alive){h.bf.heulen=8;h.heulR=r;c.howl=8;addFx('ring',c.x,c.y,.5,{r:120,blue:1});floatTxt(c.x,c.y-70,'Heulen!','#cfe4ff',14);ok=true}}
     if(c.type==='soeldner'){
-      if(i===0&&tg&&dTg<75){hurtEnemy(tg,35+30*r,true,true,false,true);if(!tg.dead)tg.stun=Math.max(tg.stun,1+.15*r);addFx('boom',tg.x,tg.y-20,.3);ok=true}
+      if(i===0&&tg&&dTg<75){hurtEnemy(tg,35+30*r,true,true,false,true);if(!tg.dead)tg.stun=Math.max(tg.stun,1+sl(r,.15,.05));addFx('boom',tg.x,tg.y-20,.3);ok=true}
       if(i===1){let n=0;for(const e of S.enemies)if(!e.dead&&Math.hypot(e.x-c.x,e.y-c.y)<200)n++;
-        if(n>=2){for(const e of S.enemies)if(!e.dead&&Math.hypot(e.x-c.x,e.y-c.y)<200){e.taunt=2.5+.3*r;e.tauntBy=c}addFx('ring',c.x,c.y,.5,{r:200,red:1});floatTxt(c.x,c.y-70,'Spott!','#ff8a6a',14);ok=true}}}
+        if(n>=2){for(const e of S.enemies)if(!e.dead&&Math.hypot(e.x-c.x,e.y-c.y)<200){e.taunt=2.5+sl(r,.3,.1);e.tauntBy=c}addFx('ring',c.x,c.y,.5,{r:200,red:1});floatTxt(c.x,c.y-70,'Spott!','#ff8a6a',14);ok=true}}}
     if(c.type==='schuetzin'&&tg){
       if(i===0){const ts=S.enemies.filter(e=>!e.dead&&Math.hypot(e.x-c.x,e.y-c.y)<compStats(c).rng+40).sort((a,b)=>Math.hypot(a.x-c.x,a.y-c.y)-Math.hypot(b.x-c.x,b.y-c.y)).slice(0,3);
         for(const e of ts)S.proj.push({k:'arrow',x:c.x,y:c.y-36,tg:e,spd:950,onHit:p=>hurtEnemy(p.tg,35+28*r,true,true,false,true)});ok=ts.length>0}
@@ -2160,25 +2242,26 @@ function hudComp(){
   const st=compStats(c);
   $('cbHp').style.width=(c.alive?c.hp/st.maxHp*100:0)+'%';$('ctHp').textContent=c.alive?Math.ceil(c.hp)+' / '+st.maxHp:'zurück in '+Math.ceil(c.respawn)+' s';
   $('cbXp').style.width=(c.lvl>=S.cfg.heldMaxStufe?100:c.xp/xpNeed(c.lvl)*100)+'%';$('cLvl').textContent='St. '+c.lvl;
-  const pp=$('cPts');pp.hidden=!(c.pts>0&&!c.auto&&[0,1,2].some(i=>compCanLearn(c,i)));pp.textContent='+'+c.pts;
+  const pp=$('cPts'),np=(c.pts>0&&[0,1,2].some(i=>compCanLearn(c,i))?c.pts:0)+c.attr;pp.hidden=!(np>0&&!c.auto);pp.textContent='+'+np;
 }
 let compFireConfirm=false;
 function renderComp(){
   const c=S.comps[0];if(!c){showScreen(null);return}
   const d=COMPS[c.type],st=compStats(c);
   $('compT').textContent=`${d.n} · Stufe ${c.lvl}`;
-  $('compInfo').textContent=`${d.role}. ${c.alive?'':'Gerade gefallen – kommt in '+Math.ceil(c.respawn)+' s an der Burg zurück. '}Fähigkeitspunkte: ${c.pts}`;
+  $('compInfo').textContent=`${d.role}. ${c.alive?'':'Gerade gefallen – kommt in '+Math.ceil(c.respawn)+' s an der Burg zurück. '}Fähigkeitspunkte: ${c.pts}`+(compMaxed(c)||c.attr?` · Attributpunkte: ${c.attr}`:'');
   $('compStats').innerHTML=[[st.maxHp,'Leben'],[Math.round((st.dmin+st.dmax)/2/st.cd)+'/s','Schaden'],[de(st.arm),'Rüstung'],[d.b.shot?Math.round(st.rng):'Nah','Reichweite']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
   $('compSk').innerHTML=d.skills.map((s,i)=>{const r=c.sk[i];
     const cur=r?s.txt(r-1):'Noch nicht gelernt.';const nx=r<s.max?`Nächste Stufe (ab Begleiterstufe ${compReq(r)}): ${s.txt(r)}`:'Maximale Stufe erreicht.';
     return `<div class="it"><span data-ci="${s.ic}"></span><div><b>${s.n}</b> · ${r}/${s.max}${s.passive?' · Passiv':' · '+s.cd+' s'}<small>${cur}<br>${nx}</small></div><button data-cl="${i}" ${compCanLearn(c,i)?'':'disabled'}>+1</button></div>`}).join('');
+  if(compMaxed(c)||c.attr>0||Object.values(c.at).some(v=>v>0))$('compSk').innerHTML+=`<h3>Attribute</h3>`+CATTR.map(a=>`<div class="tw"><div><b>${a.n}</b> · ${c.at[a.k]} Punkte · <span class="ok">gesamt ${a.t(c.at[a.k])}</span><small>Pro Punkt: ${a.d}</small></div><div class="acts"><button data-ca="${a.k}" ${c.attr>0?'':'disabled'}>+1</button></div></div>`).join('');
   document.querySelectorAll('#compSk [data-ci]').forEach(el=>el.replaceWith(iconCanvas(el.dataset.ci,20)));
   const a=$('compAuto');a.classList.toggle('on',c.auto);a.textContent='Automatisch verteilen: '+(c.auto?'Ja':'Nein');
   $('compFire').textContent=compFireConfirm?'Wirklich entlassen?':'Entlassen';
 }
 function openComp(){compFireConfirm=false;renderComp();showScreen('compP')}
 $('compBox').addEventListener('click',openComp);
-$('compSk').addEventListener('click',ev=>{const b=ev.target.closest('button[data-cl]');if(!b||b.disabled)return;compLearn(S.comps[0],+b.dataset.cl);renderComp();hudFull()});
+$('compSk').addEventListener('click',ev=>{const b=ev.target.closest('button[data-cl],button[data-ca]');if(!b||b.disabled)return;const c=S.comps[0];if(b.dataset.ca)compAttr(c,b.dataset.ca);else{compLearn(c,+b.dataset.cl);compConvert(c)}renderComp();hudFull()});
 $('compAuto').onclick=()=>{const c=S.comps[0];c.auto=!c.auto;if(c.auto)compAutoSpend(c);renderComp();hudFull()};
 $('compFire').onclick=()=>{if(!compFireConfirm){compFireConfirm=true;renderComp();return}S.comps.forEach(o=>o.gone=1);S.comps=[];compPortType=null;showScreen(null);hudFull()};
 $('compClose').onclick=()=>showScreen(null);
@@ -2309,7 +2392,7 @@ addEventListener('keydown',ev=>{
   if(ev.target.tagName==='INPUT')return;
   const k=ev.key.toLowerCase();keys[k]=true;keyVec();
   if(!S||S.state!=='play')return;
-  const iq=['q','e','r','f','g','h'].indexOf(k); if(iq>=0&&!S.paused)useSlot(iq);
+  const iq=['q','e','r','f','g','h','j','k'].indexOf(k); if(iq>=0&&!S.paused)useSlot(iq);
   const n=['1','2','3','4'].indexOf(ev.code.replace('Digit',''));
   if(n>=0&&!S.paused){ev.shiftKey?learn(n):cast(n)}
   if(k===' '&&!S.paused){ev.preventDefault();startWave()}
