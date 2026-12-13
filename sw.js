@@ -1,4 +1,4 @@
-const CACHE = 'herosiege-v0.5';
+const CACHE = 'herosiege-v0.6';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
